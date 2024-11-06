@@ -16,4 +16,4 @@ activity-ktx = { module = "androidx.activity:activity-ktx", version.ref = "activ
 ...
 [plugins]
 ```
-[[이전으로]](https://github.com/Quest-Walk/QuestWalk/wiki/Update#quest-walk)
+[[이전으로]](https://github.com/Quest-Walk/QuestWalk/wiki)
