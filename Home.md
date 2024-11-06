@@ -28,7 +28,8 @@
 
 |![image](https://github.com/user-attachments/assets/0b69ba84-ee61-4886-8f0a-3aae5611bf8d)|![image](https://github.com/user-attachments/assets/cb628659-ba44-4dfa-aa03-f34f51839f38)|![image](https://github.com/user-attachments/assets/c2a9c622-a866-40da-88d1-8e91a92eaca9)|
 |:---:|:---:|:---:|
-|[배영수](https://github.com/Bongpal-dev)|[김정현](https://github.com/KJ-Hyeon)|[심규상](https://github.com/Guri999)|
+|[배영수](https://github.com/Bongpal-dev)<br/>|[김정현](https://github.com/KJ-Hyeon)|[심규상](https://github.com/Guri999)|
+|![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)|![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)|![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)|
 
 <details><summary>HAPATAKA 1기</summary>
  [스파르타코딩클럽] 내일배움캠프 최종프로젝트 1조
