@@ -9,4 +9,4 @@
 
 ## 개선 내역
 
-- **[Version Catalogs 추가](docs/Update001.md)**
+- **[Version Catalogs 추가](https://github.com/Quest-Walk/QuestWalk/wiki/%F0%9F%9B%A0-Version-Catalogs-%EC%B6%94%EA%B0%80)**
