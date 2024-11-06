@@ -1,1 +1,1 @@
-[Home](https://github.com/Quest-Walk/QuestWalk/wiki)
+[🏚 Home](https://github.com/Quest-Walk/QuestWalk/wiki)
